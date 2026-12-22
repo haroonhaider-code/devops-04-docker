@@ -14,6 +14,11 @@ Docker Compose alongside a monitoring placeholder.
   it with your own site.
 - `.dockerignore` — keeps `.git`, logs, and env files out of the image.
 
+## Prerequisites
+
+- Docker with the Compose plugin
+- Nothing else — the sample site in `site/` builds as-is
+
 ## Run it
 
 ```bash
@@ -24,11 +29,6 @@ docker compose down
 
 The included `site/index.html` is a placeholder page. Replace the
 contents of `site/` with your own static site and rebuild.
-
-## Prerequisites
-
-- Docker with the Compose plugin
-- Nothing else — the sample site in `site/` builds as-is
 
 ## What I learned
 
